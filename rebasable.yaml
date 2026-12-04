@@ -1,0 +1,20 @@
+previews:
+  generation: automatic
+  expireAfterDays: 1
+services:
+  - type: web
+    name: dev-fpr-a
+    runtime: node
+    plan: free
+    startCommand: node index.js
+    envVars:
+      - key: ROLE
+        value: a
+  - type: web
+    name: dev-fpr-b
+    runtime: node
+    plan: free
+    startCommand: node index.js
+    envVars:
+      - key: ROLE
+        value: a
